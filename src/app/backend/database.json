@@ -1,0 +1,18 @@
+
+{
+    "users": [
+      {
+        "id": "6ca3",
+        "name": "mohammed",
+        "email": "mohd@gmail.com",
+        "phone": "8745200254"
+      },
+      {
+        "id": "46a1",
+        "name": "john",
+        "email": "john@gmail.com",
+        "phone": "7856320025"
+      }
+    ]
+  }
+  
